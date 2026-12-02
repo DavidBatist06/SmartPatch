@@ -379,7 +379,7 @@ export function createBottleScene(
   capG.add(capShell, ledBand, bezel, screen, glass, ledLight);
 
   // 02 · Câmara térmica seca: corpo de topo aberto, com as ranhuras das canetas.
-  const outer = new THREE.Mesh(new THREE.LatheGeometry(profile(R, -1.53, 1.48, 0.2, 0.2, true, 12), 96), bodyMat);
+  const outer = new THREE.Mesh(new THREE.LatheGeometry(profile(R, -1.59, 1.48, 0, 0.2, true, 12), 96), bodyMat);
   const liner = new THREE.Mesh(
     new THREE.CylinderGeometry(R - 0.2, R - 0.2, 2.9, 64, 1, true),
     new THREE.MeshStandardMaterial({ color: 0x0b1f27, roughness: 0.6, metalness: 0, side: THREE.BackSide }),
