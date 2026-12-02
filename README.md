@@ -68,14 +68,12 @@ O CI corre em cada pull request:
 
 - `ci`: lint, arquitetura, testes e build.
 - `security`: procura segredos no histórico (gitleaks) e vulnerabilidades conhecidas nas dependências (Trivy). Corre também às segundas-feiras.
-- `dependabot-automerge`: aprova e ativa o auto-merge dos pull requests do Dependabot, exceto os de versão maior.
+- Dependabot (`.github/dependabot.yml`): abre pull requests semanais com as atualizações de npm e de GitHub Actions. Revê e junta à mão: não há auto-merge.
 
-Para o auto-merge funcionar, ativa estas definições no GitHub:
+Para o CI proteger o `main`, ativa estas definições no GitHub:
 
-1. Settings, General: "Allow auto-merge".
-2. Settings, Actions, General: "Allow GitHub Actions to create and approve pull requests".
-3. Settings, Branches: protege o `main` e marca como obrigatórios os jobs `lint`, `architecture`, `test`, `build`, `secrets` e `vulnscan`. Sem isto o auto-merge junta logo, sem esperar pelo CI.
-4. Settings, Code security: liga o secret scanning e o push protection.
+1. Settings, Branches: protege o `main` e marca como obrigatórios os jobs `lint`, `architecture`, `test`, `build`, `secrets` e `vulnscan`.
+2. Settings, Code security: liga o secret scanning, o push protection e os Dependabot alerts.
 
 ## Limites conhecidos
 

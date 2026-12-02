@@ -12,7 +12,6 @@ export const SHAPE = {
   workflows: {
     ci: ['lint', 'architecture', 'test', 'build'],
     security: ['secrets', 'vulnscan'],
-    'dependabot-automerge': ['automerge'],
   },
 };
 

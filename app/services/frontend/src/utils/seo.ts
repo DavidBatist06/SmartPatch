@@ -1,7 +1,7 @@
 import { CONTACT_EMAIL } from '../defaults/contact';
 import { LOCALES, LOCALE_CODES } from '../defaults/locales';
 import { MESSAGES } from '../defaults/messages';
-import { FALLBACK_LOCALE, LOCALE_STORAGE_KEY, SITE_NAME } from '../defaults/site';
+import { FALLBACK_LOCALE, GOOGLE_SITE_VERIFICATION, LOCALE_STORAGE_KEY, SITE_NAME, THEME_COLOR } from '../defaults/site';
 import type { Locale, LocaleInfo } from '../types';
 import { pathOf } from './locale';
 
@@ -38,24 +38,50 @@ function alternateLinks(siteUrl: string): string[] {
   return links;
 }
 
+const ICON_PATH = '/icon.svg';
+const VERIFICATION_META = `<meta name="google-site-verification" content="${GOOGLE_SITE_VERIFICATION}" />`;
+const MANIFEST_LINK = '<link rel="manifest" href="/manifest.webmanifest" />';
+
 function jsonLd(locale: Locale, siteUrl: string): string {
   const messages = MESSAGES[locale];
   const url = absoluteUrl(siteUrl, pathOf(locale));
+  const organizationId = `${absoluteUrl(siteUrl, '/')}#organization`;
+  const websiteId = `${absoluteUrl(siteUrl, '/')}#website`;
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'Organization',
+        '@id': organizationId,
         name: SITE_NAME,
         url: absoluteUrl(siteUrl, '/'),
         email: CONTACT_EMAIL,
         description: messages.meta.orgDescription,
+        logo: absoluteUrl(siteUrl, ICON_PATH),
       },
-      { '@type': 'WebSite', name: SITE_NAME, url, inLanguage: htmlLangOf(locale) },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId,
+        name: SITE_NAME,
+        url: absoluteUrl(siteUrl, '/'),
+        publisher: { '@id': organizationId },
+        inLanguage: LOCALES.map((item) => item.htmlLang),
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: messages.meta.title,
+        description: messages.meta.description,
+        inLanguage: htmlLangOf(locale),
+        isPartOf: { '@id': websiteId },
+        about: { '@id': organizationId },
+      },
       {
         '@type': 'FAQPage',
         url,
         inLanguage: htmlLangOf(locale),
+        isPartOf: { '@id': `${url}#webpage` },
         mainEntity: messages.faq.items.map((item) => ({
           '@type': 'Question',
           name: item.question,
@@ -76,6 +102,8 @@ export function buildHead(locale: Locale, siteUrl: string): string {
   const lines = [
     `<title>${escapeHtml(meta.title)}</title>`,
     `<meta name="description" content="${escapeHtml(meta.description)}" />`,
+    VERIFICATION_META,
+    MANIFEST_LINK,
     '<meta name="robots" content="index, follow, max-image-preview:large" />',
     `<meta name="author" content="${SITE_NAME}" />`,
     `<link rel="canonical" href="${url}" />`,
@@ -138,6 +166,8 @@ export function buildRootPage(siteUrl: string): string {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${escapeHtml(MESSAGES[FALLBACK_LOCALE].meta.title)}</title>
     <meta name="description" content="${escapeHtml(MESSAGES[FALLBACK_LOCALE].meta.description)}" />
+    ${VERIFICATION_META}
+    ${MANIFEST_LINK}
     <link rel="canonical" href="${absoluteUrl(siteUrl, '/')}" />
     ${alternateLinks(siteUrl).join('\n    ')}
     <script>${buildDetectScript()}</script>
@@ -170,6 +200,26 @@ export function buildSitemap(siteUrl: string, lastmod: string): string {
 ${entries.join('\n')}
 </urlset>
 `;
+}
+
+export function buildManifest(): string {
+  const manifest = {
+    name: SITE_NAME,
+    short_name: SITE_NAME,
+    description: MESSAGES[FALLBACK_LOCALE].meta.description,
+    start_url: '/',
+    scope: '/',
+    display: 'browser',
+    background_color: THEME_COLOR,
+    theme_color: THEME_COLOR,
+    icons: [{ src: ICON_PATH, sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+  };
+  return `${JSON.stringify(manifest, null, 2)}\n`;
+}
+
+/** Mesmo desenho do favicon embutido no index.html. */
+export function buildIcon(): string {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="${THEME_COLOR}"/><circle cx="16" cy="16" r="8" fill="none" stroke="#32d296" stroke-width="3"/></svg>\n`;
 }
 
 export function buildRobots(siteUrl: string): string {

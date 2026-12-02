@@ -40,7 +40,7 @@ try {
   const load = (file) => vite.ssrLoadModule(path.join(serviceRoot, 'src', file));
   const { App } = await load('ui/App.tsx');
   const { LOCALES } = await load('defaults/locales.ts');
-  const { buildHead, buildRobots, buildRootPage, buildSitemap, htmlLangOf } = await load('utils/seo.ts');
+  const { buildHead, buildIcon, buildManifest, buildRobots, buildRootPage, buildSitemap, htmlLangOf } = await load('utils/seo.ts');
 
   for (const { code } of LOCALES) {
     const body = renderToString(createElement(App, { locale: code }));
@@ -54,6 +54,8 @@ try {
 
   await writeFile(path.join(dist, 'index.html'), buildRootPage(siteUrl));
   await writeFile(path.join(dist, 'sitemap.xml'), buildSitemap(siteUrl, new Date().toISOString().slice(0, 10)));
+  await writeFile(path.join(dist, 'manifest.webmanifest'), buildManifest());
+  await writeFile(path.join(dist, 'icon.svg'), buildIcon());
   await writeFile(path.join(dist, 'robots.txt'), buildRobots(siteUrl));
   console.log(`Pré-renderizadas ${LOCALES.length} páginas para ${siteUrl}`);
 } finally {

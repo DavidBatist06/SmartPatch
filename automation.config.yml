@@ -11,7 +11,3 @@ workflows:
     jobs:
       secrets: { enabled: true }
       vulnscan: { enabled: true }
-  dependabot-automerge:
-    enabled: true
-    jobs:
-      automerge: { enabled: true }

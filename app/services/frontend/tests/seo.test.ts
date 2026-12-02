@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LOCALES } from '../src/defaults/locales';
 import { MESSAGES } from '../src/defaults/messages';
-import { buildHead, buildRobots, buildRootPage, buildSitemap, escapeHtml } from '../src/utils/seo';
+import { buildHead, buildIcon, buildManifest, buildRobots, buildRootPage, buildSitemap, escapeHtml } from '../src/utils/seo';
 
 const SITE = 'https://smartpatch.example';
 
@@ -45,6 +45,26 @@ describe('buildHead', () => {
     const head = buildHead('en', SITE);
     const json = head.match(/<script type="application\/ld\+json">(.*)<\/script>/s)?.[1] ?? '';
     expect(json).not.toContain('<');
+  });
+});
+
+describe('verificação e manifesto', () => {
+  it('põe a meta da Search Console na raiz e em cada língua', () => {
+    const meta = '<meta name="google-site-verification" content="xnOnbAe4vOixdYV5Uitv1ZPcQyCZmBx2vwzJgKoOdzo" />';
+    expect(buildRootPage(SITE)).toContain(meta);
+    expect(buildHead('pt', SITE)).toContain(meta);
+  });
+
+  it('liga o manifesto e gera um JSON válido com ícone', () => {
+    expect(buildHead('en', SITE)).toContain('rel="manifest" href="/manifest.webmanifest"');
+    const manifest = JSON.parse(buildManifest());
+    expect(manifest.icons[0].src).toBe('/icon.svg');
+    expect(buildIcon()).toContain('<svg');
+  });
+
+  it('liga o WebPage ao WebSite e à Organization por @id', () => {
+    const graph = jsonLdOf(buildHead('es', SITE))['@graph'];
+    expect(graph.map((node) => node['@type'])).toEqual(['Organization', 'WebSite', 'WebPage', 'FAQPage']);
   });
 });
 
