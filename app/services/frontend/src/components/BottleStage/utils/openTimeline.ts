@@ -1,7 +1,7 @@
 /*
  * Linha temporal da abertura. `e` vai de 0 (fechada) a 1 (aberta).
  * A tampa sobe (o vedante sai do gargalo) e só depois desliza para o lado.
- * As duas canetas sobem a direito para fora da câmara seca e afastam-se um pouco.
+ * As quatro canetas sobem a direito para fora da câmara seca e afastam-se um pouco.
  * No fim, a gaveta do açúcar e o compartimento das tiras-teste saem da base com um clique.
  *
  * Medidas do modelo SmartCarry, com a base da garrafa em y = 0.
@@ -14,18 +14,18 @@ export const BODY_RADIUS = 0.92;
 /** Deslocamento que põe a base do modelo original (y = -2,27) em y = 0. */
 export const MODEL_BASE = 2.27;
 /** Topo do corpo, onde assenta a tampa. */
-export const BODY_TOP = MODEL_BASE + 1.39;
+export const BODY_TOP = MODEL_BASE + 1.48;
 /** Centro da tampa (do anel luminoso, em baixo, ao vidro do ecrã, em cima). */
 export const CAP_CENTER = MODEL_BASE + (1.48 + 2.27) / 2;
 /** Altura do eixo das canetas com a garrafa fechada. */
 export const PEN_Y = MODEL_BASE - 0.08;
 /** Distância de cada caneta ao eixo da garrafa. */
-export const PEN_OFFSET = 0.3;
-export const PEN_COUNT = 2;
+export const PEN_OFFSET = 0.46;
+export const PEN_COUNT = 4;
 /** Ângulo (à volta do eixo vertical) para onde se afasta cada caneta. */
-export const PEN_ANGLES = [-Math.PI / 2, Math.PI / 2];
+export const PEN_ANGLES = [Math.PI / 4, (3 * Math.PI) / 4, (-3 * Math.PI) / 4, -Math.PI / 4];
 /** Rotação própria de cada caneta no modelo, para o clipe não ficar igual nas duas. */
-export const PEN_SPIN = [0.4, -2.4];
+export const PEN_SPIN = [0.4, -2.4, 1.2, -1.0];
 /** Ponta de baixo e de cima de uma caneta, a partir do seu eixo. */
 export const PEN_ENDS = [-1.225, 1.34];
 /** Altura das duas gavetas da base (açúcar e tiras-teste) e o ângulo para onde saem. */
@@ -36,7 +36,7 @@ export const STRIPS_ANGLE = 0.9;
 /** Quanto a gaveta e o compartimento saem da base, com a garrafa aberta. */
 export const DRAWER_TRAVEL = 1.1;
 
-const RISE = 2.75;
+const RISE = 2.85;
 const LIFT = 0.4;
 const PEN_RADIUS = 0.16;
 const CAP_HALF = (2.27 - 1.48) / 2;

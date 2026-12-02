@@ -10,6 +10,7 @@ import {
   OPEN_DURATION,
   PEN_ANGLES,
   PEN_COUNT,
+  PEN_OFFSET,
   PEN_SPIN,
   STRIPS_ANGLE,
   STRIPS_Y,
@@ -377,15 +378,15 @@ export function createBottleScene(
   ledLight.position.set(0, 1.5, 1.05);
   capG.add(capShell, ledBand, bezel, screen, glass, ledLight);
 
-  // 02 · Câmara térmica seca: corpo de topo aberto, com as duas ranhuras das canetas.
-  const outer = new THREE.Mesh(new THREE.LatheGeometry(profile(R, -1.53, 1.39, 0.2, 0.2, true, 12), 96), bodyMat);
+  // 02 · Câmara térmica seca: corpo de topo aberto, com as ranhuras das canetas.
+  const outer = new THREE.Mesh(new THREE.LatheGeometry(profile(R, -1.53, 1.48, 0.2, 0.2, true, 12), 96), bodyMat);
   const liner = new THREE.Mesh(
     new THREE.CylinderGeometry(R - 0.2, R - 0.2, 2.9, 64, 1, true),
     new THREE.MeshStandardMaterial({ color: 0x0b1f27, roughness: 0.6, metalness: 0, side: THREE.BackSide }),
   );
   liner.position.y = -0.07;
   const gasket = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.1, 64, 1, true), rubber);
-  gasket.position.y = 1.44;
+  gasket.position.y = 1.4;
   const foot = new THREE.Mesh(new THREE.CylinderGeometry(0.84, 0.84, 0.08, 64), rubber);
   foot.position.y = -1.56;
   bodyG.add(outer, liner, gasket, foot);
@@ -405,18 +406,43 @@ export function createBottleScene(
   const spine = new THREE.Mesh(plateGeometry(R - 0.012, -2.27, -1.59, 0.09, 0.05), seamMat);
 
   // Câmara seca PCM: manga, fundo, anéis e a placa onde encaixam as canetas.
-  const sleeve = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.77, R * 0.77, 2.25, 48, 1, true), pcm);
-  sleeve.position.y = -0.16;
+  const sleeve = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.77, R * 0.77, 2.58, 48, 1, true), pcm);
+  sleeve.position.y = 0.01;
   const sleeveFloor = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.77, R * 0.77, 0.12, 48), capMat);
   sleeveFloor.position.y = -1.28;
-  const plate = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.74, R * 0.74, 0.1, 48), rubber);
-  plate.position.y = 0.65;
-  bodyG.add(label, spine, sleeve, sleeveFloor, plate);
+  bodyG.add(label, spine, sleeve, sleeveFloor);
+  // Suporte das quatro canetas: três placas com um furo por caneta e, em baixo, um copo para cada ponta.
+  const penSlots = Array.from({ length: PEN_COUNT }, (_, i) => {
+    const a = PEN_ANGLES[i] ?? 0;
+    return { x: Math.sin(a) * PEN_OFFSET, z: Math.cos(a) * PEN_OFFSET };
+  });
+  function holderPlate(y: number, material: THREE.Material): THREE.Mesh {
+    const disc = new THREE.Shape();
+    disc.absarc(0, 0, R * 0.76, 0, Math.PI * 2, false);
+    for (const slot of penSlots) {
+      const hole = new THREE.Path();
+      hole.absarc(slot.x, -slot.z, 0.165, 0, Math.PI * 2, true);
+      disc.holes.push(hole);
+    }
+    const depth = 0.1;
+    const geometry = new THREE.ExtrudeGeometry(disc, { depth, bevelEnabled: false, curveSegments: 24 });
+    geometry.rotateX(-Math.PI / 2);
+    geometry.translate(0, -depth / 2, 0);
+    const mesh = new THREE.Mesh(geometry, material);
+    mesh.position.y = y;
+    return mesh;
+  }
+  bodyG.add(holderPlate(0.85, rubber), holderPlate(-0.35, capMat), holderPlate(-1.1, capMat));
+  for (const slot of penSlots) {
+    const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.175, 0.175, 0.3, 32, 1, true), pearl);
+    cup.position.set(slot.x, -1.12, slot.z);
+    bodyG.add(cup);
+  }
   for (let i = 0; i < 4; i++) {
     bodyG.add(ring(R * 0.775, 0.018, pearl, -0.85 + i * 0.52));
   }
 
-  // Duas canetas de insulina.
+  // Quatro canetas de insulina.
   const glassWindow = new THREE.MeshPhysicalMaterial({
     color: 0xdbeafe,
     roughness: 0.12,
@@ -451,6 +477,8 @@ export function createBottleScene(
   const penColors: [number, number][] = [
     [0x0f6e7a, 0xd1d8df],
     [0xcbd5e1, 0x0f6e7a],
+    [0x1c3a41, 0xf2b95b],
+    [0xe6f4f1, 0x10b981],
   ];
   const pens: THREE.Group[] = [];
   for (let i = 0; i < PEN_COUNT; i++) {
