@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "SmartCarry — Botella térmica inteligente para plumas de insulina",
-    "description": "SmartCarry: botella térmica con anillo LED y pantalla que vigila la temperatura de tus plumas de insulina y cuenta los 28 días de uso. Prerreserva abierta.",
+    "title": "SmartCarry — Botella térmica Todo en Uno para insulina",
+    "description": "SmartCarry: botella térmica Todo en Uno con anillo LED que vigila tu insulina, guarda azúcar de rescate, tiene depósito de tiras y cuenta 28 días. Prerreserva abierta.",
     "ogTitle": "SmartCarry — Sabe en qué estado está tu insulina de un vistazo",
-    "ogDescription": "Botella térmica en seco con anillo LED, historial de temperatura y contador de 28 días. Prerreserva abierta.",
-    "twitterTitle": "SmartCarry — botella térmica inteligente para insulina",
-    "twitterDescription": "Anillo LED verde, ámbar o rojo. Sin hielo, sin dudas de viaje.",
-    "orgDescription": "Botella térmica inteligente para plumas de insulina en uso."
+    "ogDescription": "Botella térmica Todo en Uno: insulina, azúcar de rescate y depósito de tiras en un solo sitio, con anillo LED y contador de 28 días.",
+    "twitterTitle": "SmartCarry — botella térmica Todo en Uno para insulina",
+    "twitterDescription": "Insulina, azúcar de rescate y depósito de tiras en una botella térmica. Sin hielo, sin dudas de viaje.",
+    "orgDescription": "Botella térmica Todo en Uno para plumas de insulina en uso, con azúcar de rescate y depósito de tiras."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -22,7 +22,7 @@
     "eyebrow": "Preventa abierta · primer lote limitado",
     "title": "Sabe en qué estado está tu insulina.",
     "titleEm": "De un vistazo.",
-    "lede": "SmartCarry es una botella térmica en seco para plumas de insulina en uso. Un anillo LED en la tapa te dice si todo va bien, y la pantalla guarda el historial de temperatura y cuenta los 28 días.",
+    "lede": "SmartCarry es una botella térmica en seco para plumas de insulina en uso. Un anillo LED en la tapa te dice si todo va bien, y la pantalla guarda el historial de temperatura y cuenta los 28 días. Todo en un solo sitio: es una botella térmica Todo en Uno, con compartimento para azúcar de rescate y depósito de tiras.",
     "cta": "Prerreservar la mía",
     "ghost": "Ver cómo funciona",
     "fine": "Sin pago y sin compromiso. La prerreserva es solo un correo."
@@ -43,10 +43,22 @@
     }
   },
   "facts": [
-    { "value": "+1 h", "label": "de viaje con calor, el escenario que nos preocupa" },
-    { "value": "28 días", "label": "contados en la pantalla desde la apertura" },
-    { "value": "0 hielo", "label": "aislamiento en seco, sin bolsa mojada" },
-    { "value": "3 colores", "label": "verde, ámbar o rojo. Sin interpretar gráficos" }
+    {
+      "value": "+1 h",
+      "label": "de viaje con calor, el escenario que nos preocupa"
+    },
+    {
+      "value": "28 días",
+      "label": "contados en la pantalla desde la apertura"
+    },
+    {
+      "value": "0 hielo",
+      "label": "aislamiento en seco, sin bolsa mojada"
+    },
+    {
+      "value": "3 colores",
+      "label": "verde, ámbar o rojo. Sin interpretar gráficos"
+    }
   ],
   "problem": {
     "eyebrow": "El problema",
@@ -118,6 +130,10 @@
     "title": "Lo que nos suelen preguntar.",
     "items": [
       {
+        "question": "¿Qué incluye la botella térmica Todo en Uno?",
+        "answer": "Además de mantener la insulina en uso a la temperatura correcta, la botella térmica SmartCarry tiene espacio para el azúcar de rescate y un depósito de tiras. Llevas lo esencial en una sola pieza."
+      },
+      {
         "question": "¿Sirve para insulina sin abrir?",
         "answer": "No. Está pensada para plumas que ya están en uso (hasta 28 días fuera de la nevera). La insulina sin abrir debe seguir guardándose en la nevera, como indica el fabricante."
       },
@@ -144,7 +160,9 @@
     "text": "Cuéntanos cómo viajas y cómo llevas hoy la insulina. Nos ayuda a construir el producto adecuado y serás de los primeros en saber cuándo esté listo.",
     "cta": "Prerreservar por correo"
   },
-  "footer": { "project": "SmartCarry · Proyecto de Innovación y Emprendimiento" },
+  "footer": {
+    "project": "SmartCarry · Proyecto de Innovación y Emprendimiento"
+  },
   "dialog": {
     "title": "Prerreserva SmartCarry",
     "intro": "Déjanos tu correo para avisarte cuando el primer lote esté disponible. El resto es opcional.",
@@ -159,7 +177,12 @@
     "current": "¿Cómo llevas hoy la insulina?",
     "ageOptions": ["Prefiero no decirlo", "Menos de 20 años", "De 20 a 35 años", "De 36 a 60 años", "Más de 60 años"],
     "travelOptions": ["Seleccionar", "Con frecuencia", "Varias veces en verano / vacaciones", "Rara vez"],
-    "currentOptions": ["Seleccionar", "Bolsa térmica con hielo", "En el bolso, sin protección", "Termómetro digital / otra solución"],
+    "currentOptions": [
+      "Seleccionar",
+      "Bolsa térmica con hielo",
+      "En el bolso, sin protección",
+      "Termómetro digital / otra solución"
+    ],
     "submit": "Enviar prerreserva",
     "sending": "Enviando…",
     "sent": "Prerreserva registrada. ¡Gracias! Te contactaremos cuando el primer lote esté disponible.",

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "SmartCarry — Bouteille isotherme intelligente pour stylos à insuline",
-    "description": "SmartCarry : bouteille isotherme avec anneau LED et écran qui surveille la température de vos stylos à insuline et compte 28 jours d'usage. Précommande ouverte.",
+    "title": "SmartCarry — Bouteille isotherme Tout-en-Un pour insuline",
+    "description": "SmartCarry : bouteille isotherme Tout-en-Un avec anneau LED qui surveille votre insuline, range le sucre de secours, a un réservoir de bandelettes. Précommande ouverte.",
     "ogTitle": "SmartCarry — Sachez en un coup d'œil dans quel état est votre insuline",
-    "ogDescription": "Bouteille isotherme à sec avec anneau LED, historique de température et compteur de 28 jours. Précommande ouverte.",
-    "twitterTitle": "SmartCarry — bouteille isotherme intelligente pour insuline",
-    "twitterDescription": "Anneau LED vert, orange ou rouge. Sans glace, sans doute en voyage.",
-    "orgDescription": "Bouteille isotherme intelligente pour stylos à insuline en cours d'utilisation."
+    "ogDescription": "Bouteille isotherme Tout-en-Un : insuline, sucre de secours et réservoir de bandelettes au même endroit, avec anneau LED et compteur de 28 jours.",
+    "twitterTitle": "SmartCarry — bouteille isotherme Tout-en-Un pour insuline",
+    "twitterDescription": "Insuline, sucre de secours et réservoir de bandelettes dans une bouteille isotherme. Sans glace, sans doute en voyage.",
+    "orgDescription": "Bouteille isotherme Tout-en-Un pour stylos à insuline en cours d'utilisation, avec sucre de secours et réservoir de bandelettes."
   },
   "a11y": {
     "skip": "Aller au contenu",
@@ -22,7 +22,7 @@
     "eyebrow": "Prévente ouverte · premier lot limité",
     "title": "Sachez dans quel état est votre insuline.",
     "titleEm": "En un coup d'œil.",
-    "lede": "SmartCarry est une bouteille isotherme à sec pour stylos à insuline en cours d'utilisation. Un anneau LED sur le bouchon vous dit si tout va bien, et l'écran garde l'historique de température et compte les 28 jours.",
+    "lede": "SmartCarry est une bouteille isotherme à sec pour stylos à insuline en cours d'utilisation. Un anneau LED sur le bouchon vous dit si tout va bien, et l'écran garde l'historique de température et compte les 28 jours. Tout au même endroit : c'est une bouteille isotherme Tout-en-Un, avec un compartiment pour le sucre de secours et un réservoir de bandelettes.",
     "cta": "Précommander la mienne",
     "ghost": "Voir comment ça marche",
     "fine": "Sans paiement, sans engagement. La précommande n'est qu'un e-mail."
@@ -43,10 +43,22 @@
     }
   },
   "facts": [
-    { "value": "+1 h", "label": "de voyage par temps chaud, le scénario qui nous préoccupe" },
-    { "value": "28 jours", "label": "comptés à l'écran depuis l'ouverture" },
-    { "value": "0 glace", "label": "isolation à sec, sans sac mouillé" },
-    { "value": "3 couleurs", "label": "vert, orange ou rouge. Sans graphiques à interpréter" }
+    {
+      "value": "+1 h",
+      "label": "de voyage par temps chaud, le scénario qui nous préoccupe"
+    },
+    {
+      "value": "28 jours",
+      "label": "comptés à l'écran depuis l'ouverture"
+    },
+    {
+      "value": "0 glace",
+      "label": "isolation à sec, sans sac mouillé"
+    },
+    {
+      "value": "3 couleurs",
+      "label": "vert, orange ou rouge. Sans graphiques à interpréter"
+    }
   ],
   "problem": {
     "eyebrow": "Le problème",
@@ -118,6 +130,10 @@
     "title": "Ce que l'on nous demande souvent.",
     "items": [
       {
+        "question": "Que contient la bouteille isotherme Tout-en-Un ?",
+        "answer": "En plus de garder l'insuline en cours d'utilisation à la bonne température, la bouteille isotherme SmartCarry a de la place pour le sucre de secours et un réservoir de bandelettes. Vous emportez l'essentiel en une seule pièce."
+      },
+      {
         "question": "Est-ce adapté à l'insuline non ouverte ?",
         "answer": "Non. Il est conçu pour les stylos déjà en cours d'utilisation (jusqu'à 28 jours hors du réfrigérateur). L'insuline non ouverte doit rester au réfrigérateur, comme l'indique le fabricant."
       },
@@ -144,7 +160,9 @@
     "text": "Dites-nous comment vous voyagez et comment vous transportez aujourd'hui votre insuline. Cela nous aide à construire le bon produit et vous serez parmi les premiers prévenus.",
     "cta": "Précommander par e-mail"
   },
-  "footer": { "project": "SmartCarry · Projet d'Innovation et d'Entrepreneuriat" },
+  "footer": {
+    "project": "SmartCarry · Projet d'Innovation et d'Entrepreneuriat"
+  },
   "dialog": {
     "title": "Précommande SmartCarry",
     "intro": "Laissez votre e-mail pour être prévenu(e) quand le premier lot sera disponible. Le reste est facultatif.",
@@ -159,7 +177,12 @@
     "current": "Comment transportez-vous votre insuline aujourd'hui ?",
     "ageOptions": ["Je préfère ne pas le dire", "Moins de 20 ans", "De 20 à 35 ans", "De 36 à 60 ans", "Plus de 60 ans"],
     "travelOptions": ["Sélectionner", "Souvent", "Plusieurs fois l'été / en vacances", "Rarement"],
-    "currentOptions": ["Sélectionner", "Sac isotherme avec glace", "Dans le sac, sans protection", "Thermomètre numérique / autre solution"],
+    "currentOptions": [
+      "Sélectionner",
+      "Sac isotherme avec glace",
+      "Dans le sac, sans protection",
+      "Thermomètre numérique / autre solution"
+    ],
     "submit": "Envoyer la précommande",
     "sending": "Envoi…",
     "sent": "Précommande enregistrée. Merci ! Nous vous contacterons quand le premier lot sera disponible.",

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "SmartCarry — Smart thermal bottle for insulin pens",
-    "description": "SmartCarry: thermal bottle with an LED ring and screen that monitors your insulin pens' temperature and counts the 28 days of use. Pre-reservations open.",
+    "title": "SmartCarry — All-in-One thermal bottle for insulin",
+    "description": "SmartCarry: All-in-One thermal bottle with an LED ring that monitors your insulin pens' temperature, holds rescue sugar, has a test strip container and counts the 28 days. Pre-reservations open.",
     "ogTitle": "SmartCarry — Know the state of your insulin at a glance",
-    "ogDescription": "Dry thermal bottle with an LED ring, temperature history and a 28-day counter. Pre-reservations open.",
-    "twitterTitle": "SmartCarry — smart thermal bottle for insulin",
-    "twitterDescription": "Green, amber or red LED ring. No ice, no doubts on the road.",
-    "orgDescription": "Smart thermal bottle for insulin pens in use."
+    "ogDescription": "All-in-One thermal bottle: insulin, rescue sugar and a test strip container in one place, with an LED ring and a 28-day counter.",
+    "twitterTitle": "SmartCarry — All-in-One thermal bottle for insulin",
+    "twitterDescription": "Insulin, rescue sugar and a test strip container in one thermal bottle. No ice, no doubts on the road.",
+    "orgDescription": "All-in-One thermal bottle for insulin pens in use, with rescue sugar and a test strip container."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -22,7 +22,7 @@
     "eyebrow": "Pre-sale open · limited first batch",
     "title": "Know the state of your insulin.",
     "titleEm": "At a glance.",
-    "lede": "SmartCarry is a dry thermal bottle for insulin pens in use. An LED ring on the cap tells you if everything is fine, and the screen keeps the temperature history and counts the 28 days.",
+    "lede": "SmartCarry is a dry thermal bottle for insulin pens in use. An LED ring on the cap tells you if everything is fine, and the screen keeps the temperature history and counts the 28 days. Everything in one place: it is an All-in-One thermal bottle with a compartment for rescue sugar and a test strip container.",
     "cta": "Pre-reserve mine",
     "ghost": "See how it works",
     "fine": "No payment, no commitment. Pre-reserving is just an email."
@@ -43,10 +43,22 @@
     }
   },
   "facts": [
-    { "value": "+1 h", "label": "of travel in the heat, the scenario that worries us" },
-    { "value": "28 days", "label": "counted on the screen since opening" },
-    { "value": "0 ice", "label": "dry insulation, no soaked bag" },
-    { "value": "3 colours", "label": "green, amber or red. No charts to read" }
+    {
+      "value": "+1 h",
+      "label": "of travel in the heat, the scenario that worries us"
+    },
+    {
+      "value": "28 days",
+      "label": "counted on the screen since opening"
+    },
+    {
+      "value": "0 ice",
+      "label": "dry insulation, no soaked bag"
+    },
+    {
+      "value": "3 colours",
+      "label": "green, amber or red. No charts to read"
+    }
   ],
   "problem": {
     "eyebrow": "The problem",
@@ -118,6 +130,10 @@
     "title": "What people usually ask us.",
     "items": [
       {
+        "question": "What does the All-in-One thermal bottle include?",
+        "answer": "Besides keeping the insulin in use at the right temperature, the SmartCarry thermal bottle has room for rescue sugar and a test strip container. You carry the essentials in one piece."
+      },
+      {
         "question": "Is this for unopened insulin?",
         "answer": "No. It is designed for pens already in use (up to 28 days outside the fridge). Unopened insulin should still be kept in the fridge, as the manufacturer states."
       },
@@ -144,7 +160,9 @@
     "text": "Tell us how you travel and how you carry your insulin today. It helps us build the right product and you'll be among the first to know when it's ready.",
     "cta": "Pre-reserve by email"
   },
-  "footer": { "project": "SmartCarry · Innovation and Entrepreneurship Project" },
+  "footer": {
+    "project": "SmartCarry · Innovation and Entrepreneurship Project"
+  },
   "dialog": {
     "title": "SmartCarry pre-reservation",
     "intro": "Leave your email to be notified when the first batch is available. Everything else is optional.",

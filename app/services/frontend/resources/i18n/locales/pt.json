@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "SmartCarry — Garrafa térmica inteligente para canetas de insulina",
-    "description": "SmartCarry: garrafa térmica com anel LED e ecrã que vigia a temperatura das tuas canetas de insulina e conta os 28 dias de uso. Pré-reserva aberta.",
+    "title": "SmartCarry — Garrafa térmica All in One para insulina",
+    "description": "SmartCarry: garrafa térmica All in One com anel LED que vigia a temperatura das canetas de insulina, guarda o açúcar de socorro, tem depósito de tiras e conta os 28 dias. Pré-reserva aberta.",
     "ogTitle": "SmartCarry — Sabe em que estado está a tua insulina, num olhar",
-    "ogDescription": "Garrafa térmica a seco com anel LED, histórico de temperatura e contador de 28 dias. Pré-reserva aberta.",
-    "twitterTitle": "SmartCarry — garrafa térmica inteligente para insulina",
-    "twitterDescription": "Anel LED verde, amarelo ou vermelho. Sem gelo, sem dúvidas em viagem.",
-    "orgDescription": "Garrafa térmica inteligente para canetas de insulina em utilização."
+    "ogDescription": "Garrafa térmica All in One: insulina, açúcar de socorro e depósito de tiras num só sítio, com anel LED e contador de 28 dias.",
+    "twitterTitle": "SmartCarry — garrafa térmica All in One para insulina",
+    "twitterDescription": "Insulina, açúcar de socorro e depósito de tiras numa garrafa térmica. Sem gelo, sem dúvidas em viagem.",
+    "orgDescription": "Garrafa térmica All in One para canetas de insulina em utilização, com açúcar de socorro e depósito de tiras."
   },
   "a11y": {
     "skip": "Saltar para o conteúdo",
@@ -22,7 +22,7 @@
     "eyebrow": "Pré-venda aberta · 1.º lote limitado",
     "title": "Sabe em que estado está a tua insulina.",
     "titleEm": "Num olhar.",
-    "lede": "A SmartCarry é uma garrafa térmica a seco para canetas de insulina em utilização. Um anel LED na tampa diz-te se está tudo bem, e o ecrã guarda o histórico de temperatura e conta os 28 dias.",
+    "lede": "A SmartCarry é uma garrafa térmica a seco para canetas de insulina em utilização. Um anel LED na tampa diz-te se está tudo bem, e o ecrã guarda o histórico de temperatura e conta os 28 dias. Tudo num só sítio: é uma garrafa térmica All in One, com compartimento para açúcar de socorro e depósito de tiras.",
     "cta": "Pré-reservar a minha",
     "ghost": "Ver como funciona",
     "fine": "Sem pagamento, sem compromisso. A pré-reserva é só um email."
@@ -43,10 +43,22 @@
     }
   },
   "facts": [
-    { "value": "+1 h", "label": "de viagem no calor, o cenário que nos preocupa" },
-    { "value": "28 dias", "label": "contados no ecrã desde a abertura" },
-    { "value": "0 gelo", "label": "isolamento a seco, sem mala molhada" },
-    { "value": "3 cores", "label": "verde, amarelo ou vermelho. Sem interpretar gráficos" }
+    {
+      "value": "+1 h",
+      "label": "de viagem no calor, o cenário que nos preocupa"
+    },
+    {
+      "value": "28 dias",
+      "label": "contados no ecrã desde a abertura"
+    },
+    {
+      "value": "0 gelo",
+      "label": "isolamento a seco, sem mala molhada"
+    },
+    {
+      "value": "3 cores",
+      "label": "verde, amarelo ou vermelho. Sem interpretar gráficos"
+    }
   ],
   "problem": {
     "eyebrow": "O problema",
@@ -118,6 +130,10 @@
     "title": "O que nos costumam perguntar.",
     "items": [
       {
+        "question": "O que inclui a garrafa térmica All in One?",
+        "answer": "Além de manter a insulina em utilização à temperatura certa, a garrafa térmica SmartCarry tem espaço para o açúcar de socorro e um depósito de tiras. Levas o essencial numa só peça."
+      },
+      {
         "question": "Isto serve para insulina por abrir?",
         "answer": "Não. Foi pensada para canetas já em utilização (até 28 dias fora do frigorífico). A insulina por abrir continua a dever ficar no frigorífico, como indica o fabricante."
       },
@@ -144,7 +160,9 @@
     "text": "Diz-nos como viajas e como transportas hoje a insulina. Ajuda-nos a construir o produto certo e és dos primeiros a saber quando estiver pronto.",
     "cta": "Pré-reservar por email"
   },
-  "footer": { "project": "SmartCarry · Projeto de Inovação e Empreendedorismo" },
+  "footer": {
+    "project": "SmartCarry · Projeto de Inovação e Empreendedorismo"
+  },
   "dialog": {
     "title": "Pré-reserva SmartCarry",
     "intro": "Deixa o teu e-mail para seres avisado(a) quando o 1.º lote estiver disponível. O resto é opcional.",
