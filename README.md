@@ -1,6 +1,6 @@
-# SmartPatch
+# SmartCarry
 
-Página de pré-reserva da SmartPatch, uma garrafa térmica inteligente para canetas de insulina. Está em React e existe em seis línguas.
+Página de pré-reserva da SmartCarry, uma garrafa térmica inteligente para canetas de insulina. Está em React e existe em seis línguas.
 
 ## Arquitetura
 

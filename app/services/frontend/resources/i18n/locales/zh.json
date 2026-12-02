@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "SmartPatch — 胰岛素笔智能保温瓶",
-    "description": "SmartPatch：带 LED 灯环和屏幕的保温瓶，旅途中监测胰岛素笔的温度，并统计 28 天的使用时间。现已开放预订，无需冰袋。",
-    "ogTitle": "SmartPatch — 一眼看清您的胰岛素状态",
+    "title": "SmartCarry — 胰岛素笔智能保温瓶",
+    "description": "SmartCarry：带 LED 灯环和屏幕的保温瓶，旅途中监测胰岛素笔的温度，并统计 28 天的使用时间。现已开放预订，无需冰袋。",
+    "ogTitle": "SmartCarry — 一眼看清您的胰岛素状态",
     "ogDescription": "干式保温瓶，配有 LED 灯环、温度记录和 28 天计数。现已开放预订。",
-    "twitterTitle": "SmartPatch — 胰岛素智能保温瓶",
+    "twitterTitle": "SmartCarry — 胰岛素智能保温瓶",
     "twitterDescription": "绿色、黄色或红色灯环。无需冰袋，旅途无忧。",
     "orgDescription": "适用于正在使用的胰岛素笔的智能保温瓶。"
   },
   "a11y": {
     "skip": "跳到正文",
-    "logo": "SmartPatch，首页",
+    "logo": "SmartCarry，首页",
     "menu": "打开菜单",
     "mainNav": "主导航",
     "languages": "语言",
@@ -22,14 +22,14 @@
     "eyebrow": "预售开放 · 首批限量",
     "title": "了解您的胰岛素处于什么状态。",
     "titleEm": "一眼即知。",
-    "lede": "SmartPatch 是专为正在使用的胰岛素笔设计的干式保温瓶。瓶盖上的 LED 灯环告诉您一切是否正常，屏幕记录温度历史并统计 28 天。",
-    "cta": "预订我的 SmartPatch",
+    "lede": "SmartCarry 是专为正在使用的胰岛素笔设计的干式保温瓶。瓶盖上的 LED 灯环告诉您一切是否正常，屏幕记录温度历史并统计 28 天。",
+    "cta": "预订我的 SmartCarry",
     "ghost": "了解工作原理",
     "fine": "无需付款，没有任何承诺。预订只是一封电子邮件。"
   },
   "stage": {
-    "canvasLabel": "SmartPatch 瓶子的 3D 模型，内含五支胰岛素笔。拖动可旋转，摇动可打开。",
-    "svgLabel": "瓶盖带 LED 灯环和温度屏幕的 SmartPatch 瓶子",
+    "canvasLabel": "SmartCarry 瓶子的 3D 模型，内含两支胰岛素笔。拖动可旋转，摇动可打开。",
+    "svgLabel": "瓶盖带 LED 灯环和温度屏幕的 SmartCarry 瓶子",
     "tempLabel": "温度（°C）",
     "daysLabel": "胰岛素笔开封后的天数",
     "hint": "拖动旋转 · 摇动打开 · 在圆环上滑动",
@@ -98,12 +98,12 @@
   },
   "compare": {
     "eyebrow": "对比",
-    "title": "SmartPatch 对比冰袋保温包。",
+    "title": "SmartCarry 对比冰袋保温包。",
     "cta": "我想要一个",
-    "table": "SmartPatch 与冰袋保温包的对比",
+    "table": "SmartCarry 与冰袋保温包的对比",
     "topic": "超过 1 小时的旅途",
     "other": "保温包 / 温度计",
-    "ours": "SmartPatch",
+    "ours": "SmartCarry",
     "no": "否",
     "yes": "是",
     "rows": [
@@ -144,9 +144,9 @@
     "text": "告诉我们您如何出行，以及目前如何携带胰岛素。这有助于我们打造合适的产品，产品准备好时您也会最先知道。",
     "cta": "通过邮件预订"
   },
-  "footer": { "project": "SmartPatch · 创新与创业项目" },
+  "footer": { "project": "SmartCarry · 创新与创业项目" },
   "dialog": {
-    "title": "SmartPatch 预订",
+    "title": "SmartCarry 预订",
     "intro": "留下您的电子邮箱，首批产品上市时我们会通知您。其余内容均为选填。",
     "close": "关闭",
     "email": "电子邮箱",
@@ -165,6 +165,6 @@
     "sent": "预订已收到，谢谢！首批产品上市时我们会联系您。",
     "failed": "发送失败。请重试，或直接给我们发邮件。",
     "alt": "更喜欢发邮件？请写信至",
-    "autoresponse": "感谢您预订 SmartPatch！首批产品上市时我们会通知您。预订不涉及付款，也不构成购买承诺。"
+    "autoresponse": "感谢您预订 SmartCarry！首批产品上市时我们会通知您。预订不涉及付款，也不构成购买承诺。"
   }
 }

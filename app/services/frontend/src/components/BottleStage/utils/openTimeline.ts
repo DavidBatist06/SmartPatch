@@ -1,17 +1,45 @@
 /*
  * Linha temporal da abertura. `e` vai de 0 (fechada) a 1 (aberta).
  * A tampa sobe (o vedante sai do gargalo) e só depois desliza para o lado.
- * As canetas sobem a direito pelos furos; o leque só começa com a base fora da garrafa.
+ * As duas canetas sobem a direito para fora da câmara seca e afastam-se um pouco.
+ * No fim, a gaveta do açúcar e o compartimento das tiras-teste saem da base com um clique.
+ *
+ * Medidas do modelo SmartCarry, com a base da garrafa em y = 0.
  */
 
 export const OPEN_DURATION = 1.3;
-export const BODY_HEIGHT = 3;
-export const PEN_HOLE_OFFSET = 0.42;
 
-const RISE = 2.95;
-const LIFT = 0.45;
-const CAP_CENTER = (BODY_HEIGHT - 0.18 + 3.9) / 2;
-const PEN_RADIUS = 0.2;
+/** Raio exterior do corpo. */
+export const BODY_RADIUS = 0.92;
+/** Deslocamento que põe a base do modelo original (y = -2,72) em y = 0. */
+export const MODEL_BASE = 2.72;
+/** Topo do corpo, onde assenta a tampa. */
+export const BODY_TOP = MODEL_BASE + 1.76;
+/** Centro da tampa (do vedante, em baixo, ao vidro do ecrã, em cima). */
+export const CAP_CENTER = MODEL_BASE + (1.54 + 2.69) / 2;
+/** Altura do eixo das canetas com a garrafa fechada. */
+export const PEN_Y = MODEL_BASE + 0.42;
+/** Distância de cada caneta ao eixo da garrafa. */
+export const PEN_OFFSET = 0.24;
+export const PEN_COUNT = 2;
+/** Ângulo (à volta do eixo vertical) para onde se afasta cada caneta. */
+export const PEN_ANGLES = [-Math.PI / 2, Math.PI / 2];
+/** Rotação própria de cada caneta no modelo, para o clipe não ficar igual nas duas. */
+export const PEN_SPIN = [0.4, -2.4];
+/** Ponta de baixo e de cima de uma caneta, a partir do seu eixo. */
+export const PEN_ENDS = [-1.225, 1.34];
+/** Centro da gaveta do açúcar e do compartimento das tiras-teste, e o ângulo para onde saem. */
+export const SUGAR_Y = MODEL_BASE - 1.33;
+export const STRIPS_Y = MODEL_BASE - 2.24;
+export const SUGAR_ANGLE = 0.65;
+export const STRIPS_ANGLE = -0.65;
+/** Quanto a gaveta e o compartimento saem da base, com a garrafa aberta. */
+export const DRAWER_TRAVEL = 0.88;
+
+const RISE = 2.75;
+const LIFT = 0.4;
+const PEN_RADIUS = 0.16;
+const CAP_HALF = (2.69 - 1.54) / 2;
 
 export interface CapPose {
   x: number;
@@ -46,6 +74,13 @@ function segment(e: number, start: number, end: number): number {
   return ease(clamp((e - start) / (end - start)));
 }
 
+/** Sai com um pequeno ressalto no fim, como uma gaveta de mola. */
+function easeOutBack(x: number): number {
+  const c1 = 1.70158;
+  const c3 = c1 + 1;
+  return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2;
+}
+
 export function capPose(e: number): CapPose {
   const lift = segment(e, 0, 0.2);
   const slide = segment(e, 0.1, 0.42);
@@ -53,12 +88,18 @@ export function capPose(e: number): CapPose {
 }
 
 export function penPose(e: number, index: number): PenPose {
-  const delay = 0.34 + index * 0.05;
+  const delay = 0.3 + index * 0.06;
   const up = segment(e, delay, delay + 0.28);
   const fan = segment(e, delay + 0.28, delay + 0.46);
-  const a = (index / 5) * Math.PI * 2;
-  const r = PEN_HOLE_OFFSET + 0.68 * fan;
-  return { a, x: Math.sin(a) * r, z: Math.cos(a) * r, y: 1.4 + RISE * up + LIFT * fan, tilt: 0.25 * fan };
+  const a = PEN_ANGLES[index] ?? 0;
+  const r = PEN_OFFSET + 0.5 * fan;
+  return { a, x: Math.sin(a) * r, z: Math.cos(a) * r, y: PEN_Y + RISE * up + LIFT * fan, tilt: 0.25 * fan };
+}
+
+/** Quanto já saíram a gaveta do açúcar e o compartimento das tiras (0 a 1, com ressalto). */
+export function drawerPose(e: number): number {
+  const x = clamp((e - 0.5) / 0.4);
+  return x === 0 ? 0 : easeOutBack(x);
 }
 
 function middle(points: number[][], axis: number): number {
@@ -67,7 +108,7 @@ function middle(points: number[][], axis: number): number {
 }
 
 /**
- * Esfera que envolve o corpo, a tampa e as canetas no instante `e`.
+ * Esfera que envolve o corpo, a tampa, as canetas e as gavetas no instante `e`.
  * Como o modelo roda livremente, basta a esfera caber na vista.
  */
 export function openBounds(e: number): OpenBounds {
@@ -77,23 +118,33 @@ export function openBounds(e: number): OpenBounds {
   const sin = Math.sin(cap.rz);
   for (let k = 0; k < 16; k++) {
     const a = (k / 16) * Math.PI * 2;
-    const ca = Math.cos(a);
-    const sa = Math.sin(a);
-    points.push([ca, 0, sa], [ca, BODY_HEIGHT, sa]);
-    for (const ly of [-0.54, 0.54]) {
-      const lx = 1.03 * ca;
-      points.push([cap.x + lx * cos - ly * sin, CAP_CENTER + cap.y + lx * sin + ly * cos, 1.03 * sa]);
+    const ca = Math.cos(a) * BODY_RADIUS;
+    const sa = Math.sin(a) * BODY_RADIUS;
+    points.push([ca, 0, sa], [ca, BODY_TOP, sa]);
+    for (const ly of [-CAP_HALF, CAP_HALF]) {
+      points.push([cap.x + ca * cos - ly * sin, CAP_CENTER + cap.y + ca * sin + ly * cos, sa]);
     }
   }
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < PEN_COUNT; i++) {
     const pen = penPose(e, i);
     const axis = [Math.sin(pen.a) * Math.sin(pen.tilt), Math.cos(pen.tilt), Math.cos(pen.a) * Math.sin(pen.tilt)];
-    for (const s of [-1.24, 1.06]) {
-      points.push([
-        pen.x + (axis[0] ?? 0) * s,
-        pen.y + (axis[1] ?? 0) * s,
-        pen.z + (axis[2] ?? 0) * s,
-      ]);
+    for (const s of PEN_ENDS) {
+      points.push([pen.x + (axis[0] ?? 0) * s, pen.y + (axis[1] ?? 0) * s, pen.z + (axis[2] ?? 0) * s]);
+    }
+  }
+  // Cantos da frente das gavetas: saem na direção do seu ângulo.
+  const out = drawerPose(e) * DRAWER_TRAVEL;
+  for (const [angle, y] of [
+    [SUGAR_ANGLE, SUGAR_Y],
+    [STRIPS_ANGLE, STRIPS_Y],
+  ] as const) {
+    const c = Math.cos(angle);
+    const s = Math.sin(angle);
+    for (const side of [-0.4, 0.4]) {
+      const front = BODY_RADIUS + 0.05 + out;
+      for (const dy of [-0.3, 0.6]) {
+        points.push([side * c + front * s, y + dy, -side * s + front * c]);
+      }
     }
   }
   const cx = middle(points, 0);

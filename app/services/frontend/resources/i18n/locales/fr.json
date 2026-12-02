@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "SmartPatch — Bouteille isotherme intelligente pour stylos à insuline",
-    "description": "SmartPatch : bouteille isotherme avec anneau LED et écran qui surveille la température de vos stylos à insuline et compte 28 jours d'usage. Précommande ouverte.",
-    "ogTitle": "SmartPatch — Sachez en un coup d'œil dans quel état est votre insuline",
+    "title": "SmartCarry — Bouteille isotherme intelligente pour stylos à insuline",
+    "description": "SmartCarry : bouteille isotherme avec anneau LED et écran qui surveille la température de vos stylos à insuline et compte 28 jours d'usage. Précommande ouverte.",
+    "ogTitle": "SmartCarry — Sachez en un coup d'œil dans quel état est votre insuline",
     "ogDescription": "Bouteille isotherme à sec avec anneau LED, historique de température et compteur de 28 jours. Précommande ouverte.",
-    "twitterTitle": "SmartPatch — bouteille isotherme intelligente pour insuline",
+    "twitterTitle": "SmartCarry — bouteille isotherme intelligente pour insuline",
     "twitterDescription": "Anneau LED vert, orange ou rouge. Sans glace, sans doute en voyage.",
     "orgDescription": "Bouteille isotherme intelligente pour stylos à insuline en cours d'utilisation."
   },
   "a11y": {
     "skip": "Aller au contenu",
-    "logo": "SmartPatch, accueil",
+    "logo": "SmartCarry, accueil",
     "menu": "Ouvrir le menu",
     "mainNav": "Principale",
     "languages": "Langue",
@@ -22,14 +22,14 @@
     "eyebrow": "Prévente ouverte · premier lot limité",
     "title": "Sachez dans quel état est votre insuline.",
     "titleEm": "En un coup d'œil.",
-    "lede": "SmartPatch est une bouteille isotherme à sec pour stylos à insuline en cours d'utilisation. Un anneau LED sur le bouchon vous dit si tout va bien, et l'écran garde l'historique de température et compte les 28 jours.",
+    "lede": "SmartCarry est une bouteille isotherme à sec pour stylos à insuline en cours d'utilisation. Un anneau LED sur le bouchon vous dit si tout va bien, et l'écran garde l'historique de température et compte les 28 jours.",
     "cta": "Précommander la mienne",
     "ghost": "Voir comment ça marche",
     "fine": "Sans paiement, sans engagement. La précommande n'est qu'un e-mail."
   },
   "stage": {
-    "canvasLabel": "Modèle 3D de la bouteille SmartPatch avec cinq stylos à insuline à l'intérieur. Faites glisser pour tourner ; secouez pour ouvrir.",
-    "svgLabel": "Bouteille SmartPatch avec anneau LED sur le bouchon et écran de température",
+    "canvasLabel": "Modèle 3D de la bouteille SmartCarry avec deux stylos à insuline à l'intérieur. Faites glisser pour tourner ; secouez pour ouvrir.",
+    "svgLabel": "Bouteille SmartCarry avec anneau LED sur le bouchon et écran de température",
     "tempLabel": "Température (°C)",
     "daysLabel": "Jours depuis l'ouverture du stylo",
     "hint": "Glissez pour tourner · secouez pour ouvrir · faites glisser sur les anneaux",
@@ -98,12 +98,12 @@
   },
   "compare": {
     "eyebrow": "Comparaison",
-    "title": "SmartPatch contre sac avec glace.",
+    "title": "SmartCarry contre sac avec glace.",
     "cta": "Je veux la mienne",
-    "table": "Comparaison entre SmartPatch et un sac isotherme avec glace",
+    "table": "Comparaison entre SmartCarry et un sac isotherme avec glace",
     "topic": "Pour les trajets de plus de 1 h",
     "other": "Sac / thermomètre",
-    "ours": "SmartPatch",
+    "ours": "SmartCarry",
     "no": "Non",
     "yes": "Oui",
     "rows": [
@@ -144,9 +144,9 @@
     "text": "Dites-nous comment vous voyagez et comment vous transportez aujourd'hui votre insuline. Cela nous aide à construire le bon produit et vous serez parmi les premiers prévenus.",
     "cta": "Précommander par e-mail"
   },
-  "footer": { "project": "SmartPatch · Projet d'Innovation et d'Entrepreneuriat" },
+  "footer": { "project": "SmartCarry · Projet d'Innovation et d'Entrepreneuriat" },
   "dialog": {
-    "title": "Précommande SmartPatch",
+    "title": "Précommande SmartCarry",
     "intro": "Laissez votre e-mail pour être prévenu(e) quand le premier lot sera disponible. Le reste est facultatif.",
     "close": "Fermer",
     "email": "E-mail",
@@ -165,6 +165,6 @@
     "sent": "Précommande enregistrée. Merci ! Nous vous contacterons quand le premier lot sera disponible.",
     "failed": "L'envoi a échoué. Réessayez ou écrivez-nous par e-mail.",
     "alt": "Vous préférez écrire ? Contactez",
-    "autoresponse": "Merci d'avoir précommandé votre SmartPatch ! Nous vous préviendrons quand le premier lot sera disponible. La précommande n'implique ni paiement ni engagement d'achat."
+    "autoresponse": "Merci d'avoir précommandé votre SmartCarry ! Nous vous préviendrons quand le premier lot sera disponible. La précommande n'implique ni paiement ni engagement d'achat."
   }
 }

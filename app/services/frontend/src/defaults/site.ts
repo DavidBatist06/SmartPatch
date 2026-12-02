@@ -1,6 +1,6 @@
 import type { HowTabId, Locale } from '../types';
 
-export const SITE_NAME = 'SmartPatch';
+export const SITE_NAME = 'SmartCarry';
 
 /** Língua usada quando o browser não indica nenhuma das suportadas. */
 export const FALLBACK_LOCALE: Locale = 'en';

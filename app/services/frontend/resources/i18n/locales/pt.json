@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "SmartPatch — Garrafa térmica inteligente para canetas de insulina",
-    "description": "SmartPatch: garrafa térmica com anel LED e ecrã que vigia a temperatura das tuas canetas de insulina e conta os 28 dias de uso. Pré-reserva aberta.",
-    "ogTitle": "SmartPatch — Sabe em que estado está a tua insulina, num olhar",
+    "title": "SmartCarry — Garrafa térmica inteligente para canetas de insulina",
+    "description": "SmartCarry: garrafa térmica com anel LED e ecrã que vigia a temperatura das tuas canetas de insulina e conta os 28 dias de uso. Pré-reserva aberta.",
+    "ogTitle": "SmartCarry — Sabe em que estado está a tua insulina, num olhar",
     "ogDescription": "Garrafa térmica a seco com anel LED, histórico de temperatura e contador de 28 dias. Pré-reserva aberta.",
-    "twitterTitle": "SmartPatch — garrafa térmica inteligente para insulina",
+    "twitterTitle": "SmartCarry — garrafa térmica inteligente para insulina",
     "twitterDescription": "Anel LED verde, amarelo ou vermelho. Sem gelo, sem dúvidas em viagem.",
     "orgDescription": "Garrafa térmica inteligente para canetas de insulina em utilização."
   },
   "a11y": {
     "skip": "Saltar para o conteúdo",
-    "logo": "SmartPatch, início",
+    "logo": "SmartCarry, início",
     "menu": "Abrir menu",
     "mainNav": "Principal",
     "languages": "Língua",
@@ -22,14 +22,14 @@
     "eyebrow": "Pré-venda aberta · 1.º lote limitado",
     "title": "Sabe em que estado está a tua insulina.",
     "titleEm": "Num olhar.",
-    "lede": "A SmartPatch é uma garrafa térmica a seco para canetas de insulina em utilização. Um anel LED na tampa diz-te se está tudo bem, e o ecrã guarda o histórico de temperatura e conta os 28 dias.",
+    "lede": "A SmartCarry é uma garrafa térmica a seco para canetas de insulina em utilização. Um anel LED na tampa diz-te se está tudo bem, e o ecrã guarda o histórico de temperatura e conta os 28 dias.",
     "cta": "Pré-reservar a minha",
     "ghost": "Ver como funciona",
     "fine": "Sem pagamento, sem compromisso. A pré-reserva é só um email."
   },
   "stage": {
-    "canvasLabel": "Modelo 3D da garrafa SmartPatch com cinco canetas de insulina no interior. Arrasta para rodar; agita para abrir.",
-    "svgLabel": "Garrafa SmartPatch com anel LED na tampa e ecrã de temperatura",
+    "canvasLabel": "Modelo 3D da garrafa SmartCarry com duas canetas de insulina no interior. Arrasta para rodar; agita para abrir.",
+    "svgLabel": "Garrafa SmartCarry com anel LED na tampa e ecrã de temperatura",
     "tempLabel": "Temperatura (°C)",
     "daysLabel": "Dias desde que abriste a caneta",
     "hint": "Arrasta para rodar · agita para abrir · desliza nos anéis",
@@ -98,12 +98,12 @@
   },
   "compare": {
     "eyebrow": "Comparação",
-    "title": "SmartPatch vs. bolsa com gelo.",
+    "title": "SmartCarry vs. bolsa com gelo.",
     "cta": "Quero a minha",
-    "table": "Comparação entre SmartPatch e bolsa térmica com gelo",
+    "table": "Comparação entre SmartCarry e bolsa térmica com gelo",
     "topic": "Em viagens com mais de 1 h",
     "other": "Bolsa / termómetro",
-    "ours": "SmartPatch",
+    "ours": "SmartCarry",
     "no": "Não",
     "yes": "Sim",
     "rows": [
@@ -144,9 +144,9 @@
     "text": "Diz-nos como viajas e como transportas hoje a insulina. Ajuda-nos a construir o produto certo e és dos primeiros a saber quando estiver pronto.",
     "cta": "Pré-reservar por email"
   },
-  "footer": { "project": "SmartPatch · Projeto de Inovação e Empreendedorismo" },
+  "footer": { "project": "SmartCarry · Projeto de Inovação e Empreendedorismo" },
   "dialog": {
-    "title": "Pré-reserva SmartPatch",
+    "title": "Pré-reserva SmartCarry",
     "intro": "Deixa o teu e-mail para seres avisado(a) quando o 1.º lote estiver disponível. O resto é opcional.",
     "close": "Fechar",
     "email": "E-mail",
@@ -165,6 +165,6 @@
     "sent": "Pré-reserva registada. Obrigado! Entramos em contacto quando o 1.º lote estiver disponível.",
     "failed": "Não foi possível enviar. Tenta de novo ou escreve-nos por email.",
     "alt": "Preferes email? Escreve para",
-    "autoresponse": "Obrigado pela tua pré-reserva da SmartPatch! Avisamos-te quando o 1.º lote estiver disponível. A pré-reserva não implica pagamento nem compromisso de compra."
+    "autoresponse": "Obrigado pela tua pré-reserva da SmartCarry! Avisamos-te quando o 1.º lote estiver disponível. A pré-reserva não implica pagamento nem compromisso de compra."
   }
 }

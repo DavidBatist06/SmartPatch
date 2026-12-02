@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "SmartPatch — Botella térmica inteligente para plumas de insulina",
-    "description": "SmartPatch: botella térmica con anillo LED y pantalla que vigila la temperatura de tus plumas de insulina y cuenta los 28 días de uso. Prerreserva abierta.",
-    "ogTitle": "SmartPatch — Sabe en qué estado está tu insulina de un vistazo",
+    "title": "SmartCarry — Botella térmica inteligente para plumas de insulina",
+    "description": "SmartCarry: botella térmica con anillo LED y pantalla que vigila la temperatura de tus plumas de insulina y cuenta los 28 días de uso. Prerreserva abierta.",
+    "ogTitle": "SmartCarry — Sabe en qué estado está tu insulina de un vistazo",
     "ogDescription": "Botella térmica en seco con anillo LED, historial de temperatura y contador de 28 días. Prerreserva abierta.",
-    "twitterTitle": "SmartPatch — botella térmica inteligente para insulina",
+    "twitterTitle": "SmartCarry — botella térmica inteligente para insulina",
     "twitterDescription": "Anillo LED verde, ámbar o rojo. Sin hielo, sin dudas de viaje.",
     "orgDescription": "Botella térmica inteligente para plumas de insulina en uso."
   },
   "a11y": {
     "skip": "Saltar al contenido",
-    "logo": "SmartPatch, inicio",
+    "logo": "SmartCarry, inicio",
     "menu": "Abrir menú",
     "mainNav": "Principal",
     "languages": "Idioma",
@@ -22,14 +22,14 @@
     "eyebrow": "Preventa abierta · primer lote limitado",
     "title": "Sabe en qué estado está tu insulina.",
     "titleEm": "De un vistazo.",
-    "lede": "SmartPatch es una botella térmica en seco para plumas de insulina en uso. Un anillo LED en la tapa te dice si todo va bien, y la pantalla guarda el historial de temperatura y cuenta los 28 días.",
+    "lede": "SmartCarry es una botella térmica en seco para plumas de insulina en uso. Un anillo LED en la tapa te dice si todo va bien, y la pantalla guarda el historial de temperatura y cuenta los 28 días.",
     "cta": "Prerreservar la mía",
     "ghost": "Ver cómo funciona",
     "fine": "Sin pago y sin compromiso. La prerreserva es solo un correo."
   },
   "stage": {
-    "canvasLabel": "Modelo 3D de la botella SmartPatch con cinco plumas de insulina dentro. Arrastra para girar; agita para abrir.",
-    "svgLabel": "Botella SmartPatch con anillo LED en la tapa y pantalla de temperatura",
+    "canvasLabel": "Modelo 3D de la botella SmartCarry con dos plumas de insulina dentro. Arrastra para girar; agita para abrir.",
+    "svgLabel": "Botella SmartCarry con anillo LED en la tapa y pantalla de temperatura",
     "tempLabel": "Temperatura (°C)",
     "daysLabel": "Días desde que abriste la pluma",
     "hint": "Arrastra para girar · agita para abrir · desliza por los anillos",
@@ -98,12 +98,12 @@
   },
   "compare": {
     "eyebrow": "Comparación",
-    "title": "SmartPatch frente a la bolsa con hielo.",
+    "title": "SmartCarry frente a la bolsa con hielo.",
     "cta": "Quiero la mía",
-    "table": "Comparación entre SmartPatch y una bolsa térmica con hielo",
+    "table": "Comparación entre SmartCarry y una bolsa térmica con hielo",
     "topic": "En viajes de más de 1 h",
     "other": "Bolsa / termómetro",
-    "ours": "SmartPatch",
+    "ours": "SmartCarry",
     "no": "No",
     "yes": "Sí",
     "rows": [
@@ -144,9 +144,9 @@
     "text": "Cuéntanos cómo viajas y cómo llevas hoy la insulina. Nos ayuda a construir el producto adecuado y serás de los primeros en saber cuándo esté listo.",
     "cta": "Prerreservar por correo"
   },
-  "footer": { "project": "SmartPatch · Proyecto de Innovación y Emprendimiento" },
+  "footer": { "project": "SmartCarry · Proyecto de Innovación y Emprendimiento" },
   "dialog": {
-    "title": "Prerreserva SmartPatch",
+    "title": "Prerreserva SmartCarry",
     "intro": "Déjanos tu correo para avisarte cuando el primer lote esté disponible. El resto es opcional.",
     "close": "Cerrar",
     "email": "Correo electrónico",
@@ -165,6 +165,6 @@
     "sent": "Prerreserva registrada. ¡Gracias! Te contactaremos cuando el primer lote esté disponible.",
     "failed": "No se pudo enviar. Inténtalo de nuevo o escríbenos por correo.",
     "alt": "¿Prefieres el correo? Escribe a",
-    "autoresponse": "¡Gracias por prerreservar tu SmartPatch! Te avisaremos cuando el primer lote esté disponible. La prerreserva no implica pago ni compromiso de compra."
+    "autoresponse": "¡Gracias por prerreservar tu SmartCarry! Te avisaremos cuando el primer lote esté disponible. La prerreserva no implica pago ni compromiso de compra."
   }
 }

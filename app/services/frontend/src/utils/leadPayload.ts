@@ -21,7 +21,7 @@ export function buildLeadPayload(
 ): Record<string, string> {
   const email = valueOrDefault(lead.email);
   return {
-    _subject: `Nova pré-reserva SmartPatch: ${email}`,
+    _subject: `Nova pré-reserva SmartCarry: ${email}`,
     _template: 'table',
     _captcha: 'false',
     _replyto: email,

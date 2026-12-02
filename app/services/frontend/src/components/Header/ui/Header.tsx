@@ -24,7 +24,7 @@ export function Header({ switcher, onReserve }: HeaderProps) {
       <div className="wrap nav">
         <a className="logo" href="#top" aria-label={t.a11y.logo}>
           <i />
-          SmartPatch
+          SmartCarry
         </a>
         <nav className={menuOpen ? 'links open' : 'links'} id="menu" aria-label={t.a11y.mainNav}>
           {NAV_SECTION_IDS.map((id, index) => (

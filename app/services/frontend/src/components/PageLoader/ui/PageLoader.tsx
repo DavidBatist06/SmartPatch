@@ -14,7 +14,7 @@ export function PageLoader({ visible }: PageLoaderProps) {
     <div className={visible ? 'page-loader' : 'page-loader done'} role="status" aria-label={t.a11y.loading}>
       <div className="loader-brand" aria-hidden="true">
         <i className="loader-mark" />
-        <span className="loader-name">SmartPatch</span>
+        <span className="loader-name">SmartCarry</span>
         <span className="spinner" />
       </div>
     </div>
