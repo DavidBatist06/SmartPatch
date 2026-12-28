@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = 'smartpatchempreendorismo@gmail.com';
+export const CONTACT_EMAIL = 'smartcarry27st@gmail.com';
 
 export const MAILTO_SUBJECT = 'Pré-reserva SmartCarry — Pré-venda';
 
