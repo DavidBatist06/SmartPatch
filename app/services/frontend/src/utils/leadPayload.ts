@@ -10,7 +10,7 @@ function valueOrDefault(value: string): string {
 }
 
 /**
- * Monta o corpo JSON que o FormSubmit transforma num email em tabela.
+ * Monta o corpo JSON que o script da Google grava e envia por email.
  * Os campos para a equipa ficam em português. A resposta automática vai na língua do visitante.
  */
 export function buildLeadPayload(

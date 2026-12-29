@@ -131,7 +131,7 @@ export function PreReserveDialog({ open, place, onClose }: PreReserveDialogProps
               placeholder={text.emailPlaceholder}
               onInput={(event) => {
                 // O browser bloqueia o envio enquanto houver uma mensagem de validade. É só conveniência:
-                // quem desligar o JavaScript contorna-a, e o FormSubmit não valida o domínio.
+                // quem desligar o JavaScript contorna-a, e o script não valida o domínio.
                 const input = event.currentTarget;
                 const valid = input.value === '' || hasKnownTld(input.value);
                 input.setCustomValidity(valid ? '' : text.emailInvalid);
