@@ -182,6 +182,7 @@
     "sending": "Sending…",
     "sent": "Pre-reservation received. Thank you! We will be in touch when the first batch is available.",
     "failed": "We could not send it. Try again or write to us by email.",
+    "slow": "This is taking longer than usual. If it does not work, send an email directly to",
     "alt": "Prefer email? Write to",
     "autoresponse": "Thank you for pre-reserving your SmartCarry! We will let you know when the first batch is available. Pre-reserving implies no payment or purchase commitment."
   }

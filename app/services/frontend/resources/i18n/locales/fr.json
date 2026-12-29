@@ -187,6 +187,7 @@
     "sending": "Envoi…",
     "sent": "Précommande enregistrée. Merci ! Nous vous contacterons quand le premier lot sera disponible.",
     "failed": "L'envoi a échoué. Réessayez ou écrivez-nous par e-mail.",
+    "slow": "L'envoi est plus long que d'habitude. S'il échoue, envoyez un e-mail directement à",
     "alt": "Vous préférez écrire ? Contactez",
     "autoresponse": "Merci d'avoir précommandé votre SmartCarry ! Nous vous préviendrons quand le premier lot sera disponible. La précommande n'implique ni paiement ni engagement d'achat."
   }

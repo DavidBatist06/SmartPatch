@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { CONTACT_EMAIL } from '../../../defaults/contact';
 import { AGE_VALUES, CURRENT_VALUES, TRAVEL_VALUES } from '../../../defaults/reservation';
 import { useI18n } from '../../../hooks/useI18n';
@@ -6,6 +6,9 @@ import type { CtaPlace } from '../../../types';
 import { hasKnownTld } from '../../../utils/email';
 import { useLeadForm } from '../hooks/useLeadForm';
 import './PreReserveDialog.css';
+
+/** Ao fim deste tempo a enviar, mostra o email como alternativa. */
+const SLOW_AFTER_MS = 30_000;
 
 interface PreReserveDialogProps {
   open: boolean;
@@ -43,6 +46,19 @@ export function PreReserveDialog({ open, place, onClose }: PreReserveDialogProps
   const titleId = useId();
   const { status, handleInput, handleSubmit, handleClosed } = useLeadForm(open, place);
 
+  const [slow, setSlow] = useState(false);
+
+  useEffect(() => {
+    if (status !== 'sending') {
+      return;
+    }
+    const timer = window.setTimeout(() => setSlow(true), SLOW_AFTER_MS);
+    return () => {
+      window.clearTimeout(timer);
+      setSlow(false);
+    };
+  }, [status]);
+
   useEffect(() => {
     const dialog = ref.current;
     if (!dialog) {
@@ -72,6 +88,9 @@ export function PreReserveDialog({ open, place, onClose }: PreReserveDialogProps
   }, [open, status]);
 
   let message = '';
+  if (status === 'sending' && slow) {
+    message = `${text.slow} ${CONTACT_EMAIL}`;
+  }
   if (status === 'sent') {
     message = text.sent;
   }

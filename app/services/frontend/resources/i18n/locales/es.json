@@ -187,6 +187,7 @@
     "sending": "Enviando…",
     "sent": "Prerreserva registrada. ¡Gracias! Te contactaremos cuando el primer lote esté disponible.",
     "failed": "No se pudo enviar. Inténtalo de nuevo o escríbenos por correo.",
+    "slow": "Está tardando más de lo normal. Si no funciona, envía un correo directamente a",
     "alt": "¿Prefieres el correo? Escribe a",
     "autoresponse": "¡Gracias por prerreservar tu SmartCarry! Te avisaremos cuando el primer lote esté disponible. La prerreserva no implica pago ni compromiso de compra."
   }

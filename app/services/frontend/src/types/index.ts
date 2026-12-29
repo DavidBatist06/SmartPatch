@@ -108,6 +108,7 @@ export interface Messages {
     sending: string;
     sent: string;
     failed: string;
+    slow: string;
     alt: string;
     autoresponse: string;
   };
