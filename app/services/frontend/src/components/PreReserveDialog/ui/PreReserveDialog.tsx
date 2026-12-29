@@ -56,6 +56,21 @@ export function PreReserveDialog({ open, place, onClose }: PreReserveDialogProps
     }
   }, [open]);
 
+  useEffect(() => {
+    const basePath = window.location.pathname;
+    if (!open) {
+      if (window.location.hash === '#pre-reserva' || window.location.hash === '#obrigado') {
+        window.history.replaceState(null, '', basePath);
+      }
+      return;
+    }
+    if (status === 'sent') {
+      window.history.replaceState(null, '', `${basePath}#obrigado`);
+    } else {
+      window.history.replaceState(null, '', `${basePath}#pre-reserva`);
+    }
+  }, [open, status]);
+
   let message = '';
   if (status === 'sent') {
     message = text.sent;
