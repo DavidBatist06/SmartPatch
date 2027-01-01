@@ -161,7 +161,14 @@
     "cta": "Pre-reserve by email"
   },
   "footer": {
-    "project": "SmartCarry · Innovation and Entrepreneurship Project"
+    "project": "SmartCarry · Innovation and Entrepreneurship Project",
+    "cookies": "Cookies"
+  },
+  "consent": {
+    "label": "Cookie notice",
+    "text": "We use Google cookies to measure visits and ad performance, only if you accept. You can change your choice at the bottom of the page.",
+    "accept": "Accept",
+    "reject": "Reject"
   },
   "dialog": {
     "title": "SmartCarry pre-reservation",

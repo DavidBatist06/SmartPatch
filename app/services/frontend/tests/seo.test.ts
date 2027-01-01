@@ -86,6 +86,10 @@ describe('páginas auxiliares', () => {
     }
   });
 
+  it('mantém os parâmetros do anúncio no redirecionamento', () => {
+    expect(buildRootPage(SITE)).toContain('location.search + location.hash');
+  });
+
   it('não duplica a barra quando o domínio acaba em /', () => {
     expect(buildHead('en', `${SITE}/`)).toContain(`href="${SITE}/en/"`);
   });

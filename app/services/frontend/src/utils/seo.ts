@@ -148,7 +148,7 @@ export function buildDetectScript(): string {
     '    var primary = String(tags[i]).toLowerCase().split("-")[0];',
     '    if (codes.indexOf(primary) > -1) { chosen = primary; }',
     '  }',
-    `  location.replace("/" + (chosen || ${JSON.stringify(FALLBACK_LOCALE)}) + "/");`,
+    `  location.replace("/" + (chosen || ${JSON.stringify(FALLBACK_LOCALE)}) + "/" + location.search + location.hash);`,
     '})();',
   ].join('\n');
 }

@@ -156,7 +156,14 @@
     "cta": "通过邮件预订"
   },
   "footer": {
-    "project": "SmartCarry · 创新与创业项目"
+    "project": "SmartCarry · 创新与创业项目",
+    "cookies": "Cookie 设置"
+  },
+  "consent": {
+    "label": "Cookie 提示",
+    "text": "仅在你同意后，我们才使用 Google Cookie 统计访问量和广告效果。你可以在页面底部更改选择。",
+    "accept": "接受",
+    "reject": "拒绝"
   },
   "dialog": {
     "title": "SmartCarry 预订",

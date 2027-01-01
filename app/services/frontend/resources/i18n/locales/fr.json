@@ -161,7 +161,14 @@
     "cta": "Précommander par e-mail"
   },
   "footer": {
-    "project": "SmartCarry · Projet d'Innovation et d'Entrepreneuriat"
+    "project": "SmartCarry · Projet d'Innovation et d'Entrepreneuriat",
+    "cookies": "Cookies"
+  },
+  "consent": {
+    "label": "Avis sur les cookies",
+    "text": "Nous utilisons des cookies Google pour mesurer les visites et l’efficacité des publicités, seulement si vous acceptez. Vous pouvez modifier votre choix en bas de page.",
+    "accept": "Accepter",
+    "reject": "Refuser"
   },
   "dialog": {
     "title": "Précommande SmartCarry",

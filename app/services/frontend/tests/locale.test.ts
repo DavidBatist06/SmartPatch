@@ -36,13 +36,13 @@ describe('localeFromPath', () => {
 });
 
 /** Corre o script da página "/" com um browser falso e devolve o destino do redirecionamento. */
-function redirectFor(languages: string[], saved: string | null): string {
+function redirectFor(languages: string[], saved: string | null, search = ''): string {
   let target = '';
   const run = new Function('navigator', 'localStorage', 'location', buildDetectScript());
   run(
     { languages, language: languages[0] },
     { getItem: () => saved },
-    { replace: (url: string) => (target = url) },
+    { search, hash: '', replace: (url: string) => (target = url) },
   );
   return target;
 }
@@ -59,6 +59,10 @@ describe('script de deteção da raiz', () => {
 
   it('ignora uma língua guardada que já não existe', () => {
     expect(redirectFor(['es'], 'xx')).toBe('/es/');
+  });
+
+  it('mantém o gclid do anúncio', () => {
+    expect(redirectFor(['pt-PT'], null, '?gclid=abc')).toBe('/pt/?gclid=abc');
   });
 
   it('usa inglês sem correspondência', () => {

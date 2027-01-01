@@ -3,6 +3,7 @@ import type { FormEvent } from 'react';
 import { useI18n } from '../../../hooks/useI18n';
 import { sendLead } from '../../../services/leadClient';
 import { trackEvent } from '../../../services/analytics';
+import { pushTagEvent } from '../../../services/tagManager';
 import type { CtaPlace, LeadFields } from '../../../types';
 
 export type LeadStatus = 'idle' | 'sending' | 'sent' | 'error';
@@ -64,6 +65,7 @@ export function useLeadForm(open: boolean, place: CtaPlace) {
       await sendLead(lead, locale, t.dialog.autoresponse);
       sent.current = true;
       trackEvent('pre-order-made', { local: place });
+      pushTagEvent('pre_reserva', { local: place, lingua: locale });
       form.reset();
       setStatus('sent');
     } catch {

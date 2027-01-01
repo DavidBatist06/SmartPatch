@@ -88,7 +88,8 @@ export interface Messages {
   };
   faq: { eyebrow: string; title: string; items: FaqText[] };
   final: { title: string; text: string; cta: string };
-  footer: { project: string };
+  footer: { project: string; cookies: string };
+  consent: { label: string; text: string; accept: string; reject: string };
   dialog: {
     title: string;
     intro: string;

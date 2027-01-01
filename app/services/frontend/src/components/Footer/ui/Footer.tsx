@@ -1,5 +1,6 @@
 import { CONTACT_EMAIL } from '../../../defaults/contact';
 import { useI18n } from '../../../hooks/useI18n';
+import { openConsentSettings } from '../../../services/tagManager';
 import './Footer.css';
 
 export function Footer() {
@@ -12,6 +13,9 @@ export function Footer() {
         <span suppressHydrationWarning>
           © {new Date().getFullYear()} {t.footer.project}
         </span>
+        <button type="button" onClick={openConsentSettings}>
+          {t.footer.cookies}
+        </button>
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
       </div>
     </footer>

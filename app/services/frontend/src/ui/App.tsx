@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BottleStage } from '../components/BottleStage';
 import { Compare } from '../components/Compare';
+import { CookieBanner } from '../components/CookieBanner';
 import { Facts } from '../components/Facts';
 import { Faq } from '../components/Faq';
 import { FinalCta } from '../components/FinalCta';
@@ -68,6 +69,7 @@ export function App({ locale }: AppProps) {
         <FinalCta onReserve={() => openReserve('pre-reserva')} />
       </main>
       <Footer />
+      <CookieBanner />
       <PreReserveDialog
         open={reserve.open}
         place={reserve.place}

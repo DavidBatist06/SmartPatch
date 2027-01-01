@@ -161,7 +161,14 @@
     "cta": "Prerreservar por correo"
   },
   "footer": {
-    "project": "SmartCarry · Proyecto de Innovación y Emprendimiento"
+    "project": "SmartCarry · Proyecto de Innovación y Emprendimiento",
+    "cookies": "Cookies"
+  },
+  "consent": {
+    "label": "Aviso de cookies",
+    "text": "Usamos cookies de Google para medir las visitas y la eficacia de los anuncios, solo si aceptas. Puedes cambiar tu elección al final de la página.",
+    "accept": "Aceptar",
+    "reject": "Rechazar"
   },
   "dialog": {
     "title": "Prerreserva SmartCarry",
